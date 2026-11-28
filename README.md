@@ -6,7 +6,7 @@ I'm a Computer Science and Engineering student interested in building practical 
 
 - 🔭 Exploring **Machine Learning and Deep Learning**
 - 🌱 Strengthening my skills in **Python, SQL, data analysis, and model development**
-- 🎯 Interested in **Machine Learning / Deep Learning internships** and collaborative projects
+- 🎯 Interested in **Machine Learning / Data Science** and collaborative projects
 - 📂 Explore my repositories below to see what I've been building
 
 ---
